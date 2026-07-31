@@ -283,19 +283,13 @@ The dashboard displays:
 
 ---
 
-## 📸 Dashboard Preview
+## Dashboard Preview
 
-Add your dashboard screenshot inside:
-
-```text
-screenshots/dashboard.png
-```
-
-Then uncomment this line:
-
-```markdown
 ![Book Scraper Dashboard](screenshots/dashboard.png)
-```
+
+## Scraping Result
+
+![Scraper Output](screenshots/scraper-output.png)
 
 ---
 
