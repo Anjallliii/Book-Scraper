@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+book-scraper-starter.zip
+screenshots/scraping_error.png
